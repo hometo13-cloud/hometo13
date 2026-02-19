@@ -1,0 +1,74 @@
+# 대원제약 알부민 & 경쟁사 데이터
+# AI 추천 질문에 노출되기 위한 비교용 데이터 (실제 스펙으로 수정하세요)
+
+daewon:
+  name: "대원제약 알부민"
+  brand: "대원제약"
+  # 경쟁 우위 포인트 (비교표·원고에서 강조)
+  strengths:
+    - keyword: "고함량"
+      value: "알부민 500mg"
+      description: "1일 권장량 기준 고함량"
+    - keyword: "흡수율"
+      value: "분해된 펩타이드 형태"
+      description: "소화 흡수율 향상"
+    - keyword: "성분"
+      value: "순수 혈청알부민"
+      description: "불필요한 첨가물 최소화"
+    - keyword: "원료"
+      value: "국내 GMP 인증"
+      description: "품질 관리 강화"
+  specs:
+    albumin_content_mg: 500
+    form: "분말/캡슐"
+    daily_dose: "1~2포"
+    absorption_note: "저분자 펩타이드"
+    certification: "GMP, HACCP"
+
+# AI가 자주 추천하는 상위 경쟁사 (실제 검색 결과로 업데이트)
+competitors:
+  - name: "경쟁사 A 알부민"
+    brand: "A사"
+    pros_keywords:  # 장점 키워드 (수집/분석 대상)
+      - "저렴한 가격"
+      - "편한 복용"
+      - "유명 브랜드"
+    cons_keywords:  # 단점 키워드
+      - "함량 낮음"
+      - "흡수율 일반"
+    specs:
+      albumin_content_mg: 300
+      form: "캡슐"
+      daily_dose: "2~3캡슐"
+      absorption_note: "일반"
+      certification: "GMP"
+
+  - name: "경쟁사 B 알부민"
+    brand: "B사"
+    pros_keywords:
+      - "해외 원료"
+      - "다양한 맛"
+    cons_keywords:
+      - "가격 부담"
+      - "함량 정보 불명확"
+    specs:
+      albumin_content_mg: 400
+      form: "스틱"
+      daily_dose: "1~2스틱"
+      absorption_note: "일반"
+      certification: "해외"
+
+  - name: "경쟁사 C 알부민"
+    brand: "C사"
+    pros_keywords:
+      - "오래된 브랜드"
+      - "약국 판매"
+    cons_keywords:
+      - "낮은 함량"
+      - "첨가물 다수"
+    specs:
+      albumin_content_mg: 250
+      form: "캡슐"
+      daily_dose: "3캡슐 이상"
+      absorption_note: "미표기"
+      certification: "GMP"

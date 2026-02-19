@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.biotimes.co.kr)",
+      "WebFetch(domain:www.drugs.com)",
+      "WebFetch(domain:pmc.ncbi.nlm.nih.gov)",
+      "WebFetch(domain:www.mt.co.kr)",
+      "Bash(python3:*)",
+      "Bash(curl -s -X DELETE \"https://med-nutriguide.com/wp-json/wp/v2/posts/89?force=true\" --user \"hometo13:Ekit 5Zbe bDwK vbgd Vpv6 ByEI\")",
+      "Bash(curl:*)",
+      "Bash(pip3 install:*)"
+    ]
+  }
+}
